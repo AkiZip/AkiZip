@@ -21,7 +21,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-30 21:36+0800\n"
-"PO-Revision-Date: 2026-12-01 21:02+0000\n"
+"PO-Revision-Date: 2026-12-01 21:08+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/akizip/akizip/"
@@ -184,7 +184,7 @@ msgstr "Metod"
 
 #: src/ui/info_dialog.py:189
 msgid "Solid"
-msgstr "Solid"
+msgstr "Solidkomprimering"
 
 #: src/ui/info_dialog.py:190
 msgid "Blocks"
@@ -1066,7 +1066,7 @@ msgstr "Maximal"
 
 #: src/compress-dialog.ui:203 src/preferences.ui:87
 msgid "Ultra"
-msgstr "Ultra"
+msgstr "Ultrahög"
 
 #: src/compress-dialog.ui:214 src/preferences.ui:95
 msgid "Algorithm"
